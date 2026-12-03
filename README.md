@@ -10,6 +10,17 @@
 
 ## Install
 
+**Clone & ready-to-use:**
+```bash
+git clone https://github.com/ReffkiAndreaPratama/clipdeck.git
+cd clipdeck
+make install
+make scan     # scan library
+make serve    # web
+```
+
+## Install
+
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e .

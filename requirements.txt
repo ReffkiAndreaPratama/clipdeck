@@ -1,0 +1,3 @@
+socialdl @ git+https://github.com/ReffkiAndreaPratama/socialdl
+fastapi
+uvicorn
