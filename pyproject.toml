@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipdeck"
+version = "0.1.0"
+description = "Local offline media library for video/photo."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+all = ["socialdl", "fastapi", "uvicorn"]
+
+[tool.setuptools.packages.find]
+include = ["clipdeck*"]

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+node_modules/
+target/
+dist/
+build/
+downloads/
+archiva.db
+clipdeck-index.json
+thumbs/
+cookies.txt
+.env
